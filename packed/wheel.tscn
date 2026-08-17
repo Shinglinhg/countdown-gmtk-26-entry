@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bomguyoofning"]
+
+[ext_resource type="Texture2D" uid="uid://cd4sray37lbg5" path="res://assets/images/wheel.png" id="1_4rhe0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_erttj"]
+radius = 4.0
+
+[node name="Body2" type="RigidBody2D" unique_id=632410810 groups=["wheels"]]
+mass = 0.5
+linear_damp = 0.1
+angular_damp = 0.3
+
+[node name="Joint" type="PinJoint2D" parent="." unique_id=1375749526]
+node_a = NodePath("..")
+node_b = NodePath("../../../Chassis")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=544375181]
+shape = SubResource("CircleShape2D_erttj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=46966426]
+texture = ExtResource("1_4rhe0")

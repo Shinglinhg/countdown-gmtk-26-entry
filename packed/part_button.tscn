@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dqj10fedhkb3m"]
+
+[ext_resource type="Script" uid="uid://bi5ddc1nygrau" path="res://scripts/part_button.gd" id="1_4jy83"]
+[ext_resource type="Texture2D" uid="uid://cd4sray37lbg5" path="res://assets/images/wheel.png" id="2_4e1i0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ybgwm"]
+bg_color = Color(0.9254902, 0.8235294, 0.6862745, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.7019608, 0.62352943, 0.5254902, 1)
+corner_detail = 1
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+anti_aliasing = false
+
+[node name="PartButton" type="GridContainer" unique_id=719933686]
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 3
+script = ExtResource("1_4jy83")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1033885795]
+layout_mode = 2
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer" unique_id=753462080]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ybgwm")
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel" unique_id=1748236804]
+custom_minimum_size = Vector2(16, 16)
+custom_maximum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("2_4e1i0")

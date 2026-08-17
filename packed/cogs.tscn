@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://ppdqdf4o6mxc"]
+
+[ext_resource type="Script" uid="uid://ckrxbsv3u3ys2" path="res://scripts/cogs.gd" id="1_aw7mi"]
+[ext_resource type="ArrayMesh" uid="uid://3ef5mfsdt5wv" path="res://assets/models/cog_1.res" id="1_d1oow"]
+[ext_resource type="ArrayMesh" uid="uid://bnufsva4mv6i8" path="res://assets/models/cog_2.res" id="3_aw7mi"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r4nm0"]
+shading_mode = 0
+diffuse_mode = 3
+specular_mode = 2
+disable_ambient_light = true
+disable_fog = true
+albedo_color = Color(0.68235296, 0.60784316, 0.5058824, 1)
+
+[node name="SubViewport" type="SubViewport" unique_id=1251160195]
+transparent_bg = true
+snap_2d_transforms_to_pixel = true
+snap_2d_vertices_to_pixel = true
+scaling_3d_mode = 5
+canvas_item_default_texture_filter = 0
+sdf_oversize = 0
+size = Vector2i(192, 192)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=659630085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.53152394, 5.7927337)
+projection = 1
+size = 4.0
+
+[node name="Cogs" type="Node" parent="." unique_id=1965696967]
+script = ExtResource("1_aw7mi")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Cogs" unique_id=1009088988]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.2628398, -0.21621704, 2.393619)
+material_override = SubResource("StandardMaterial3D_r4nm0")
+mesh = ExtResource("1_d1oow")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Cogs" unique_id=1056188409]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 3.061098, 0.71221924, 2.393619)
+material_override = SubResource("StandardMaterial3D_r4nm0")
+mesh = ExtResource("1_d1oow")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Cogs" unique_id=22505911]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.995682, -0.06676364, 2.393619)
+material_override = SubResource("StandardMaterial3D_r4nm0")
+mesh = ExtResource("3_aw7mi")
+
+[node name="Cogs2" type="Node" parent="." unique_id=916547010]
+script = ExtResource("1_aw7mi")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Cogs2" unique_id=587374714]
+transform = Transform3D(-1.9976264, -0.09740955, 0, 0.09740955, -1.9976264, 0, 0, 0, 2, -2.2558813, 2.4593506, 1.3317451)
+material_override = SubResource("StandardMaterial3D_r4nm0")
+mesh = ExtResource("1_d1oow")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Cogs2" unique_id=1188078614]
+transform = Transform3D(-1.9976264, -0.09740955, 0, 0.09740955, -1.9976264, 0, 0, 0, 2, -3.1041403, 2.396974, 1.3317451)
+material_override = SubResource("StandardMaterial3D_r4nm0")
+mesh = ExtResource("1_d1oow")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Cogs2" unique_id=63494000]
+transform = Transform3D(-1.9976264, -0.09740955, 0, 0.09740955, -1.9976264, 0, 0, 0, 2, -2.6188793, 1.7716197, 1.3317451)
+material_override = SubResource("StandardMaterial3D_r4nm0")
+mesh = ExtResource("3_aw7mi")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="Cogs2" unique_id=783942611]
+transform = Transform3D(-1.9976264, -0.09740955, 0, 0.09740955, -1.9976264, 0, 0, 0, 2, -3.0920277, 1.0889456, 1.3317451)
+material_override = SubResource("StandardMaterial3D_r4nm0")
+mesh = ExtResource("3_aw7mi")

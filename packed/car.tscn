@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://c23bykpc0x0h7"]
+
+[ext_resource type="Script" uid="uid://c06un7bwelgi3" path="res://scripts/car.gd" id="1_vldah"]
+[ext_resource type="Texture2D" uid="uid://iltt7858ueal" path="res://assets/images/car.png" id="2_7mewx"]
+[ext_resource type="Script" uid="uid://dik8ckugoubi7" path="res://scripts/modules_manager.gd" id="3_vldah"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0l8qm"]
+size = Vector2(16, 8)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0l8qm"]
+radius = 4.0
+
+[node name="Car" type="Node2D" unique_id=956963207 groups=["car"]]
+script = ExtResource("1_vldah")
+
+[node name="Chassis" type="RigidBody2D" parent="." unique_id=1625897508]
+linear_damp = 0.3
+angular_damp = 3.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chassis" unique_id=811370949]
+shape = SubResource("RectangleShape2D_0l8qm")
+
+[node name="Sprite2D" type="Sprite2D" parent="Chassis" unique_id=1786214880]
+texture = ExtResource("2_7mewx")
+
+[node name="CarFocusCamera" type="Camera2D" parent="Chassis" unique_id=499354517 groups=["creation_only"]]
+offset = Vector2(-24, 0)
+ignore_rotation = false
+zoom = Vector2(2, 2)
+
+[node name="PlacementDetector" type="Area2D" parent="Chassis" unique_id=1316295167]
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chassis/PlacementDetector" unique_id=1763203735]
+shape = SubResource("CircleShape2D_0l8qm")
+
+[node name="Modules" type="Node2D" parent="." unique_id=1196836472]
+script = ExtResource("3_vldah")
